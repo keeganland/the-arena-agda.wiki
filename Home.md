@@ -9,7 +9,7 @@ We currently have created a series of 3 battles in an arena and a dungeon floor.
 
 The game mechanics are supposed to be simple. We wanted to keep the player interactions to a minimum while allowing a huge possibility of different puzzles/battles. We initially wanted both characters to complement each other. Egnevy (the boy) is a “tank” character and protects Eva (the girl) with a shield ability and a stun ability, while Eva deals damage with a higher DPS and heals Egnevy. 
 
-This post will relate the process of creating the game, from the initial design to its current state. 
+This wiki will relate the process of creating the game, from the initial design to its current state. 
 
 ***
 
