@@ -18,15 +18,9 @@ This wiki will relate the process of creating the game, from the initial design 
 1. [Table of Contents](#table-of-contents)
 1. [History](#History)
 1. [Design Goals](#Design-Goals)
-1. [Design: Early-Stage – Prototypes](#design-early-stage--prototypes)
    1. [Character Movement](#character-movement)
    1. [Battle Gameplay](#battle-gameplay)
    1. [Character Behaviour](#character-behaviour)
-1. [Design: Early-Stage – Challenges](#design-early-stage--challenges)
-1. [Design: Mid-Stage](#design-mid-stage)
-1. [Design: Mid-Stage – Retrospective](#design-mid-stage--retrospective)
-1. [Project Continuation](#project-continuation)
-
 
 # History
 Our development team for The Arena consists of Alexandre Guichet, Patric McConnell, Keegan Landrigan, Ryan Donnelly and Eloise Zahabi. We met through the UBC AMS Game Development Association and received support from this club for this project in its early stages.
@@ -44,11 +38,9 @@ We set up few ground rules:
 
 * Stay simple, the gameplay should be as accessible as possible
 * Bring a fun challenging aspect: we didn’t want to create a game too easy to clear
-* Make it simple to replicate: we want to create as much content as possible, as quickly as possible
+* Make it simple to iterate: we want to create as much content as possible, as quickly as possible
 
 Those were the main goals we hoped to keep in mind all time when creating the game. 
-
-# Design: Early-Stage – Prototypes
 
 In The Arena you play two characters at once. In order for this to make sense and be fun, we need the characters to have a certain amount of autonomy: when the player controls Eva, Egnevy should not be totally idle. Failing this would destroy the dynamic we are trying to create. 
 
@@ -100,11 +92,3 @@ Our characters can:
 * Move, attack an enemy and interact with NPCs/objects by right clicking
 * See enemy stats by left clicking on them
 * Activate spells by pressing “q”, “w” or clicking on the UI 
-
-
-# Design: Early-Stage – Challenges
-
-
-# Design: Mid-Stage
-# Design: Mid-Stage – Retrospective
-# Project Continuation
